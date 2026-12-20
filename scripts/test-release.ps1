@@ -37,6 +37,10 @@ try {
 }
 finally { $zip.Dispose() }
 $manifestDir = Join-Path $ReleaseDirectory "winget\manifests\a\AGSoto\PowerMouse\$version"
+$localeManifest = Get-Content -LiteralPath (Join-Path $manifestDir 'AGSoto.PowerMouse.locale.en-US.yaml')
+if ($localeManifest -cnotcontains 'PrivacyUrl: https://github.com/agsoto/PowerMouse/blob/master/PRIVACY.md') {
+    throw 'WinGet manifest must link to the PowerMouse privacy policy.'
+}
 $installerManifest = Get-Content -LiteralPath (Join-Path $manifestDir 'AGSoto.PowerMouse.installer.yaml') -Raw
 $installerHash = (Get-FileHash -LiteralPath (Join-Path $ReleaseDirectory $expectedNames[0]) -Algorithm SHA256).Hash
 if ($installerManifest -notmatch "(?m)^  InstallerSha256: $installerHash\r?$" -or

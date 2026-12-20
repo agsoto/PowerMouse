@@ -74,6 +74,7 @@ PackageLocale: en-US
 Publisher: PowerMouse contributors
 PublisherUrl: https://github.com/agsoto/PowerMouse
 PublisherSupportUrl: https://github.com/agsoto/PowerMouse/issues
+PrivacyUrl: https://github.com/agsoto/PowerMouse/blob/master/PRIVACY.md
 PackageName: PowerMouse
 PackageUrl: https://github.com/agsoto/PowerMouse
 License: MIT

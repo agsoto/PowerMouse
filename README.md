@@ -97,7 +97,7 @@ To return to normal permissions, disable **Always run as administrator**, exit, 
 
 ## Settings and logs
 
-PowerMouse does not send telemetry.
+PowerMouse does not send telemetry. The [privacy policy](https://github.com/agsoto/PowerMouse/blob/master/PRIVACY.md) explains screen access, local diagnostics, and how to delete your data.
 
 - Settings: `%LOCALAPPDATA%\PowerMouse\settings.json`
 - Logs: `%LOCALAPPDATA%\PowerMouse\Logs`
