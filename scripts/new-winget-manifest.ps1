@@ -57,7 +57,6 @@ ProductCode: '{B1293760-1F68-47D9-9000-F2B4071C66AE}_is1'
 AppsAndFeaturesEntries:
 - DisplayName: PowerMouse $version
   Publisher: PowerMouse contributors
-  DisplayVersion: $version
   ProductCode: '{B1293760-1F68-47D9-9000-F2B4071C66AE}_is1'
 Installers:
 - Architecture: x64
